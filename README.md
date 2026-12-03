@@ -1,1 +1,1 @@
-# Guessing game mohawk lab
+# Times Tables Lab
