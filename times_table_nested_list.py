@@ -2,7 +2,7 @@
 # In this exercise we're building the timetable for 2 to 4 from 2 to 8 inclusive
 # Ther result will be something like
 # [[4,6,8,...,16],[6,9,...,24],[8,12,16,...,32]]
-
+# This code has been edited by Wesmond Samuels. GO ME
 cntr1=2 # Used to track outer loop, timetables for numbers 2, 3 and 4 only
 outer=[] # Main nested list containing timetable for the three numbers above
 while cntr1 <= 4:
